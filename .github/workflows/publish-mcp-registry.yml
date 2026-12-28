@@ -1,0 +1,26 @@
+name: Publish AgentGrid MCP Servers to Official Registry
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download mcp-publisher v1.8.46
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.46/mcp-publisher_linux_amd64.tar.gz" -o mcp-publisher.tar.gz
+          tar -xzf mcp-publisher.tar.gz mcp-publisher
+          chmod +x mcp-publisher
+      - name: Login via GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+      - name: Validate and publish all 5 server cards
+        run: |
+          for slug in b2b-domain-intel-mcp eu-ted-procurement-mcp product-recall-barcode-mcp spain-eu-kyb-dora-mcp us-federal-register-mcp; do
+            echo "=== Publishing $slug ==="
+            cp "mcp/$slug/server-card.json" server.json
+            ./mcp-publisher validate server.json
+            ./mcp-publisher publish
+          done
