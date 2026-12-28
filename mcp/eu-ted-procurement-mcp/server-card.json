@@ -1,40 +1,26 @@
 {
-  "specVersion": "1.0",
-  "serverInfo": {
-    "name": "eu-ted-procurement-mcp",
-    "title": "EU TED Public Procurement & Tender Monitor MCP API",
-    "version": "1.0.0",
-    "description": "Zero-browser MCP server querying the official EU TED API v3 for European public tenders by CPV code, country, incremental diffs, and bid digests."
-  },
-  "protocolVersion": "2025-03-26",
-  "transport": {
-    "type": "streamable-http",
-    "endpoint": "https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp"
-  },
-  "authentication": {
-    "type": "bearer",
-    "header": "Authorization",
-    "prefix": "Bearer",
-    "description": "Apify API token (APIFY_TOKEN)"
-  },
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.octaviobottari/eu-ted-procurement-mcp",
+  "title": "EU TED Public Procurement & Tender Monitor MCP API",
+  "description": "Zero-browser MCP querying official EU TED API v3 for European public tenders, diffs, and digests.",
+  "version": "1.0.0",
   "websiteUrl": "https://apify.com/agentgrid/eu-ted-procurement-mcp",
-  "repository": "https://github.com/octaviobottari/eu-ted-procurement-mcp",
-  "tools": [
+  "repository": {
+    "url": "https://github.com/octaviobottari/eu-ted-procurement-mcp",
+    "source": "github"
+  },
+  "remotes": [
     {
-      "name": "search_ted_tenders",
-      "description": "Search active European public tenders via EU TED API v3 by CPV code, country, buyer, and date filters."
-    },
-    {
-      "name": "get_tender_summary",
-      "description": "Return a compact, agent-friendly summary of a single EU TED notice including deadline, value, and official URL."
-    },
-    {
-      "name": "diff_new_tenders",
-      "description": "Return only newly published or updated EU TED tenders since a timestamp or previously seen notice IDs."
-    },
-    {
-      "name": "export_tender_digest",
-      "description": "Format a deadline-sorted public procurement digest ready for Slack, email, or Notion workflows."
+      "type": "streamable-http",
+      "url": "https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in format: Bearer <APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }

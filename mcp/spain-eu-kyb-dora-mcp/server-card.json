@@ -1,40 +1,26 @@
 {
-  "specVersion": "1.0",
-  "serverInfo": {
-    "name": "spain-eu-kyb-dora-mcp",
-    "title": "EU DORA & Spain KYB Verifier (VIES, LEI, BORME) MCP",
-    "version": "1.0.0",
-    "description": "Zero-browser MCP server for EU DORA and section 6a UStG KYB compliance verifying EC VIES VAT, GLEIF LEI (ISO 17442), Spain BORME, and SHA-256 OWASP-safe CSV audit artifacts."
-  },
-  "protocolVersion": "2025-03-26",
-  "transport": {
-    "type": "streamable-http",
-    "endpoint": "https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp"
-  },
-  "authentication": {
-    "type": "bearer",
-    "header": "Authorization",
-    "prefix": "Bearer",
-    "description": "Apify API token (APIFY_TOKEN)"
-  },
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.octaviobottari/spain-eu-kyb-dora-mcp",
+  "title": "EU DORA & Spain KYB Verifier (VIES, LEI, BORME) MCP",
+  "description": "Zero-browser MCP for EU DORA KYB: EC VIES VAT, GLEIF LEI, Spain BORME, and SHA-256 CSV audits.",
+  "version": "1.0.0",
   "websiteUrl": "https://apify.com/agentgrid/spain-eu-kyb-dora-mcp",
-  "repository": "https://github.com/octaviobottari/spain-eu-kyb-dora-mcp",
-  "tools": [
+  "repository": {
+    "url": "https://github.com/octaviobottari/spain-eu-kyb-dora-mcp",
+    "source": "github"
+  },
+  "remotes": [
     {
-      "name": "verify_eu_vat_vies",
-      "description": "Validate EU/XI VAT numbers via official EC VIES with retry handling for transient rate limits."
-    },
-    {
-      "name": "lookup_gleif_lei",
-      "description": "Verify ISO 17442 checksum locally and fetch official GLEIF LEI status, renewal dates, and parent entities."
-    },
-    {
-      "name": "search_spain_borme",
-      "description": "Query Spain BOE/BORME official gazette records to enrich EU vendor KYB checks."
-    },
-    {
-      "name": "generate_kyb_dora_audit",
-      "description": "Produce an EU DORA and section 6a UStG audit bundle with OWASP-safe CSV output and SHA-256 hash."
+      "type": "streamable-http",
+      "url": "https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in format: Bearer <APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }

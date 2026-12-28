@@ -1,40 +1,26 @@
 {
-  "specVersion": "1.0",
-  "serverInfo": {
-    "name": "us-federal-register-mcp",
-    "title": "US Federal Register Regulatory Diff & Monitor MCP",
-    "version": "1.0.0",
-    "description": "Zero-browser MCP server querying the official US Federal Register API v1 for agency rules, open comment deadlines, incremental diffs, and CFR impact summaries."
-  },
-  "protocolVersion": "2025-03-26",
-  "transport": {
-    "type": "streamable-http",
-    "endpoint": "https://agentgrid--us-federal-register-mcp.apify.actor/mcp"
-  },
-  "authentication": {
-    "type": "bearer",
-    "header": "Authorization",
-    "prefix": "Bearer",
-    "description": "Apify API token (APIFY_TOKEN)"
-  },
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.octaviobottari/us-federal-register-mcp",
+  "title": "US Federal Register Regulatory Diff & Monitor MCP",
+  "description": "Zero-browser MCP querying US Federal Register API v1 for agency rules, deadlines, and diffs.",
+  "version": "1.0.0",
   "websiteUrl": "https://apify.com/agentgrid/us-federal-register-mcp",
-  "repository": "https://github.com/octaviobottari/us-federal-register-mcp",
-  "tools": [
+  "repository": {
+    "url": "https://github.com/octaviobottari/us-federal-register-mcp",
+    "source": "github"
+  },
+  "remotes": [
     {
-      "name": "search_federal_rules",
-      "description": "Search US Federal Register rules, proposed rules, notices, and presidential documents by agency or keyword."
-    },
-    {
-      "name": "get_comment_deadlines",
-      "description": "List open public comment deadlines sorted by urgency using the official Federal Register API v1."
-    },
-    {
-      "name": "diff_new_publications",
-      "description": "Return only newly published Federal Register documents since the previous run or ISO timestamp."
-    },
-    {
-      "name": "summarize_regulatory_impact",
-      "description": "Generate a compact summary containing agency, affected CFR references, effective dates, and official link."
+      "type": "streamable-http",
+      "url": "https://agentgrid--us-federal-register-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in format: Bearer <APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
