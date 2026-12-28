@@ -1,0 +1,111 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "AgentGrid",
+    "name": "AgentGrid",
+    "identifier": "octaviobottari.github.io",
+    "url": "https://octaviobottari.github.io"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:octaviobottari.github.io:server:b2b-domain-intel-mcp",
+      "displayName": "B2B Lead Enrichment, Email Verifier & Domain Intel MCP",
+      "type": "application/mcp-server+json",
+      "url": "https://octaviobottari.github.io/mcp/b2b-domain-intel-mcp/server-card.json",
+      "endpoint": "https://agentgrid--b2b-domain-intel-mcp.apify.actor/mcp",
+      "description": "Zero-browser MCP server for B2B email verification (MX, disposable, typo checks), DNS/SPF/DKIM/DMARC/BIMI/TLS audits, direct authoritative RDAP, tech stack detection, and lead enrichment.",
+      "representativeQueries": [
+        "Verify if a B2B email address is deliverable and not disposable",
+        "Audit a domain for SPF, DKIM, DMARC, BIMI, and TLS security issues",
+        "Check domain age and registrar via RDAP and detect its tech stack",
+        "Enrich a B2B lead from a company email or domain"
+      ],
+      "trustManifest": {
+        "publisher": "AgentGrid",
+        "homepage": "https://apify.com/agentgrid/b2b-domain-intel-mcp",
+        "repository": "https://github.com/octaviobottari/b2b-domain-intel-mcp",
+        "lastUpdated": "2026-12-28"
+      }
+    },
+    {
+      "identifier": "urn:air:octaviobottari.github.io:server:eu-ted-procurement-mcp",
+      "displayName": "EU TED Public Procurement & Tender Monitor MCP API",
+      "type": "application/mcp-server+json",
+      "url": "https://octaviobottari.github.io/mcp/eu-ted-procurement-mcp/server-card.json",
+      "endpoint": "https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp",
+      "description": "Zero-browser MCP server querying the official EU TED API v3 for European public tenders by CPV code, country, incremental diffs, and bid digests.",
+      "representativeQueries": [
+        "Search active European public tenders by CPV code and country",
+        "Get a compact summary of an EU TED procurement notice",
+        "Find newly published EU TED tenders since the last check",
+        "Export a deadline-sorted bid digest for public procurement alerts"
+      ],
+      "trustManifest": {
+        "publisher": "AgentGrid",
+        "homepage": "https://apify.com/agentgrid/eu-ted-procurement-mcp",
+        "repository": "https://github.com/octaviobottari/eu-ted-procurement-mcp",
+        "lastUpdated": "2026-12-28"
+      }
+    },
+    {
+      "identifier": "urn:air:octaviobottari.github.io:server:product-recall-barcode-mcp",
+      "displayName": "Product Recall & EAN Barcode Monitor MCP API",
+      "type": "application/mcp-server+json",
+      "url": "https://octaviobottari.github.io/mcp/product-recall-barcode-mcp/server-card.json",
+      "endpoint": "https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp",
+      "description": "Zero-browser MCP server checking EAN/GTIN/UPC barcodes and consumer product recalls across EU RappelConso, US openFDA, and US CPSC official APIs.",
+      "representativeQueries": [
+        "Check if an EAN or UPC barcode has an active consumer product recall",
+        "Search product recalls across EU RappelConso, openFDA, and CPSC",
+        "Get new safety recalls published since a specific date",
+        "Assess recall severity and risk summary for a batch of retail SKUs"
+      ],
+      "trustManifest": {
+        "publisher": "AgentGrid",
+        "homepage": "https://apify.com/agentgrid/product-recall-barcode-mcp",
+        "repository": "https://github.com/octaviobottari/product-recall-barcode-mcp",
+        "lastUpdated": "2026-12-28"
+      }
+    },
+    {
+      "identifier": "urn:air:octaviobottari.github.io:server:spain-eu-kyb-dora-mcp",
+      "displayName": "EU DORA & Spain KYB Verifier (VIES, LEI, BORME) MCP",
+      "type": "application/mcp-server+json",
+      "url": "https://octaviobottari.github.io/mcp/spain-eu-kyb-dora-mcp/server-card.json",
+      "endpoint": "https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp",
+      "description": "Zero-browser MCP server for EU DORA and section 6a UStG KYB compliance verifying EC VIES VAT, GLEIF LEI (ISO 17442), Spain BORME, and SHA-256 OWASP-safe CSV audit artifacts.",
+      "representativeQueries": [
+        "Verify a European company VAT number via official EC VIES",
+        "Look up a GLEIF LEI code and parent ownership status",
+        "Search Spain BORME official gazette filings for a company",
+        "Generate a SHA-256 OWASP-safe KYB compliance audit record for EU DORA"
+      ],
+      "trustManifest": {
+        "publisher": "AgentGrid",
+        "homepage": "https://apify.com/agentgrid/spain-eu-kyb-dora-mcp",
+        "repository": "https://github.com/octaviobottari/spain-eu-kyb-dora-mcp",
+        "lastUpdated": "2026-12-28"
+      }
+    },
+    {
+      "identifier": "urn:air:octaviobottari.github.io:server:us-federal-register-mcp",
+      "displayName": "US Federal Register Regulatory Diff & Monitor MCP",
+      "type": "application/mcp-server+json",
+      "url": "https://octaviobottari.github.io/mcp/us-federal-register-mcp/server-card.json",
+      "endpoint": "https://agentgrid--us-federal-register-mcp.apify.actor/mcp",
+      "description": "Zero-browser MCP server querying the official US Federal Register API v1 for agency rules, open comment deadlines, incremental diffs, and CFR impact summaries.",
+      "representativeQueries": [
+        "Search US Federal Register rules, proposed rules, and notices by agency",
+        "List open public comment deadlines ordered by urgency",
+        "Get new US Federal Register publications since the last check",
+        "Summarize regulatory impact and affected CFR sections for a rule"
+      ],
+      "trustManifest": {
+        "publisher": "AgentGrid",
+        "homepage": "https://apify.com/agentgrid/us-federal-register-mcp",
+        "repository": "https://github.com/octaviobottari/us-federal-register-mcp",
+        "lastUpdated": "2026-12-28"
+      }
+    }
+  ]
+}

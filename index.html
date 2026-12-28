@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentGrid — Zero-Browser Remote MCP Servers</title>
+  <meta name="description" content="Five production-ready, read-only, zero-browser Model Context Protocol (MCP) servers querying official public APIs, DNS, and RDAP registries via Streamable HTTP.">
+  <link rel="ai-catalog" type="application/json" href="/.well-known/ai-catalog.json">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --code-bg: #0b0f14;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --border: #d0d7de;
+        --text: #1f2328;
+        --muted: #59636e;
+        --accent: #0969da;
+        --code-bg: #eff1f3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+    .subtitle { margin: 0 0 1rem; color: var(--muted); max-width: 68ch; }
+    .top-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .card h2 { margin: 0; font-size: 1.125rem; line-height: 1.35; }
+    .card p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .endpoint {
+      display: block;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem 0.65rem;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.8rem;
+      overflow-wrap: anywhere;
+      color: var(--text);
+    }
+    .links {
+      margin-top: auto;
+      padding-top: 0.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.9rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>AgentGrid MCP Servers</h1>
+      <p class="subtitle">
+        Five production-ready, zero-browser, read-only remote Model Context Protocol (MCP) servers over Streamable HTTP.
+        Direct official public APIs, DNS-over-HTTPS/TLS, and authoritative RDAP with Bearer API key authentication (<code>APIFY_TOKEN</code>) and $0 charge on errors.
+      </p>
+      <div class="top-links">
+        <a href="https://apify.com/agentgrid">Apify Store Profile</a>
+        <a href="https://github.com/octaviobottari">GitHub</a>
+        <a href="/.well-known/ai-catalog.json">AI Catalog Manifest (JSON)</a>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="MCP Server Catalog">
+      <article class="card">
+        <h2>B2B Lead Enrichment, Email Verifier &amp; Domain Intel MCP</h2>
+        <p>B2B email verification (MX, disposable, typo checks), DNS/SPF/DKIM/DMARC/BIMI/TLS audits, direct authoritative RDAP, tech stack detection, and lead enrichment.</p>
+        <div class="meta"><strong>Sources:</strong> Direct DNS-over-HTTPS/TLS &amp; authoritative RDAP</div>
+        <code class="endpoint">https://agentgrid--b2b-domain-intel-mcp.apify.actor/mcp</code>
+        <div class="links">
+          <a href="https://apify.com/agentgrid/b2b-domain-intel-mcp">Apify Store</a>
+          <a href="https://github.com/octaviobottari/b2b-domain-intel-mcp">GitHub Repo</a>
+          <a href="/mcp/b2b-domain-intel-mcp/server-card.json">Server Card</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>EU TED Public Procurement &amp; Tender Monitor MCP API</h2>
+        <p>European public tenders queried by CPV code and country, compact summaries, incremental diffs, and deadline-sorted bid digests.</p>
+        <div class="meta"><strong>Sources:</strong> Official EU TED API v3</div>
+        <code class="endpoint">https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp</code>
+        <div class="links">
+          <a href="https://apify.com/agentgrid/eu-ted-procurement-mcp">Apify Store</a>
+          <a href="https://github.com/octaviobottari/eu-ted-procurement-mcp">GitHub Repo</a>
+          <a href="/mcp/eu-ted-procurement-mcp/server-card.json">Server Card</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Product Recall &amp; EAN Barcode Monitor MCP API</h2>
+        <p>EAN/GTIN/UPC barcode safety lookups, multi-registry recall search, incremental feeds, and SKU risk severity summaries.</p>
+        <div class="meta"><strong>Sources:</strong> EU RappelConso v2, US openFDA &amp; US CPSC</div>
+        <code class="endpoint">https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp</code>
+        <div class="links">
+          <a href="https://apify.com/agentgrid/product-recall-barcode-mcp">Apify Store</a>
+          <a href="https://github.com/octaviobottari/product-recall-barcode-mcp">GitHub Repo</a>
+          <a href="/mcp/product-recall-barcode-mcp/server-card.json">Server Card</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>EU DORA &amp; Spain KYB Verifier (VIES, LEI, BORME) MCP</h2>
+        <p>EU DORA and &sect; 6a UStG KYB compliance checks combining VAT, LEI (ISO 17442), Spain BORME filings, and OWASP-safe CSV audit bundles with SHA-256 hashes.</p>
+        <div class="meta"><strong>Sources:</strong> Official EC VIES, GLEIF LEI &amp; Spain BOE/BORME</div>
+        <code class="endpoint">https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp</code>
+        <div class="links">
+          <a href="https://apify.com/agentgrid/spain-eu-kyb-dora-mcp">Apify Store</a>
+          <a href="https://github.com/octaviobottari/spain-eu-kyb-dora-mcp">GitHub Repo</a>
+          <a href="/mcp/spain-eu-kyb-dora-mcp/server-card.json">Server Card</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>US Federal Register Regulatory Diff &amp; Monitor MCP</h2>
+        <p>US agency rules, proposed rules, open comment deadlines, incremental diffs, and compact CFR regulatory impact summaries.</p>
+        <div class="meta"><strong>Sources:</strong> Official US Federal Register API v1</div>
+        <code class="endpoint">https://agentgrid--us-federal-register-mcp.apify.actor/mcp</code>
+        <div class="links">
+          <a href="https://apify.com/agentgrid/us-federal-register-mcp">Apify Store</a>
+          <a href="https://github.com/octaviobottari/us-federal-register-mcp">GitHub Repo</a>
+          <a href="/mcp/us-federal-register-mcp/server-card.json">Server Card</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- GLAMA_CONNECTOR_BADGES_PLACEHOLDER -->
+
+    <footer>
+      Authentication: send <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code> over Streamable HTTP (<code>/mcp</code>).
+      Machine-readable catalog: <a href="/.well-known/ai-catalog.json">/.well-known/ai-catalog.json</a>.
+    </footer>
+  </main>
+</body>
+</html>

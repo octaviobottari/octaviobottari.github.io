@@ -1,0 +1,40 @@
+{
+  "specVersion": "1.0",
+  "serverInfo": {
+    "name": "b2b-domain-intel-mcp",
+    "title": "B2B Lead Enrichment, Email Verifier & Domain Intel MCP",
+    "version": "1.0.0",
+    "description": "Zero-browser MCP server for B2B email verification (MX, disposable, typo checks), DNS/SPF/DKIM/DMARC/BIMI/TLS audits, direct authoritative RDAP, tech stack detection, and lead enrichment."
+  },
+  "protocolVersion": "2025-03-26",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://agentgrid--b2b-domain-intel-mcp.apify.actor/mcp"
+  },
+  "authentication": {
+    "type": "bearer",
+    "header": "Authorization",
+    "prefix": "Bearer",
+    "description": "Apify API token (APIFY_TOKEN)"
+  },
+  "websiteUrl": "https://apify.com/agentgrid/b2b-domain-intel-mcp",
+  "repository": "https://github.com/octaviobottari/b2b-domain-intel-mcp",
+  "tools": [
+    {
+      "name": "verify_email",
+      "description": "Verify B2B email syntax, disposable/role status, common typos, and live MX records."
+    },
+    {
+      "name": "audit_domain_security",
+      "description": "Audit DNS, SPF, DKIM, DMARC, BIMI, MTA-STS, and TLS posture plus direct authoritative RDAP metadata."
+    },
+    {
+      "name": "inspect_company_website",
+      "description": "Inspect public website metadata, headers, and SaaS/tech stack fingerprints without a headless browser."
+    },
+    {
+      "name": "enrich_b2b_lead",
+      "description": "Combine email verification, domain security audit, RDAP age, and website tech stack into a compact lead profile."
+    }
+  ]
+}

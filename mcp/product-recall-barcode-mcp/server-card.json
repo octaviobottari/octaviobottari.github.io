@@ -1,0 +1,40 @@
+{
+  "specVersion": "1.0",
+  "serverInfo": {
+    "name": "product-recall-barcode-mcp",
+    "title": "Product Recall & EAN Barcode Monitor MCP API",
+    "version": "1.0.0",
+    "description": "Zero-browser MCP server checking EAN/GTIN/UPC barcodes and consumer product recalls across EU RappelConso, US openFDA, and US CPSC official APIs."
+  },
+  "protocolVersion": "2025-03-26",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp"
+  },
+  "authentication": {
+    "type": "bearer",
+    "header": "Authorization",
+    "prefix": "Bearer",
+    "description": "Apify API token (APIFY_TOKEN)"
+  },
+  "websiteUrl": "https://apify.com/agentgrid/product-recall-barcode-mcp",
+  "repository": "https://github.com/octaviobottari/product-recall-barcode-mcp",
+  "tools": [
+    {
+      "name": "check_barcode_recalls",
+      "description": "Check EAN/GTIN/UPC barcodes against EU RappelConso v2, US openFDA, and US CPSC official recall datasets."
+    },
+    {
+      "name": "search_recalls",
+      "description": "Search consumer product recalls by brand, keyword, risk category, source registry, or publication date."
+    },
+    {
+      "name": "get_new_recalls_since",
+      "description": "Return incremental product recall alerts published after a given ISO date or checkpoint."
+    },
+    {
+      "name": "assess_sku_risk_summary",
+      "description": "Classify matched recalls by severity and recommended retail action without excessive raw payload."
+    }
+  ]
+}
