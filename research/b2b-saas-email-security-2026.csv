@@ -1,0 +1,101 @@
+domain,securityGrade,securityScore,mailProvider,spfEnforcement,dkimFound,dmarcPolicy,bimiPresent,caaPresent,tlsProtocol,hsts,csp,rdapRegistrar,latencyMs
+stripe.com,A,95,Google Workspace,soft_fail (~all),true,reject,false,true,TLSv1.3,true,true,SafeNames Ltd.,1755
+linear.app,A,88,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"CloudFlare, Inc.",803
+notion.so,B,81,,soft_fail (~all),false,quarantine,true,false,TLSv1.3,true,true,,411
+figma.com,A,94,Google Workspace,hard_fail (-all),true,quarantine,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",3852
+vercel.com,A,90,Google Workspace,soft_fail (~all),true,quarantine,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",2748
+supabase.com,A,90,Google Workspace,soft_fail (~all),false,reject,false,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",2962
+cloudflare.com,A,95,Custom / Self-hosted,hard_fail (-all),false,reject,true,false,TLSv1.3,true,true,"Cloudflare, Inc.",3810
+datadoghq.com,A,90,Google Workspace,soft_fail (~all),false,reject,false,false,TLSv1.3,true,true,"NameCheap, Inc.",3105
+hubspot.com,B,80,Google Workspace,missing,true,reject,true,false,TLSv1.3,true,true,MarkMonitor Inc.,2791
+salesforce.com,A,86,Proofpoint,soft_fail (~all),true,reject,true,false,TLSv1.3,true,false,MarkMonitor Inc.,3616
+slack.com,A,98,Google Workspace,hard_fail (-all),false,reject,false,true,TLSv1.3,true,true,MarkMonitor Inc.,961
+zoom.us,A,90,Proofpoint,soft_fail (~all),true,reject,true,true,TLSv1.3,true,true,,2766
+atlassian.com,A,89,Proofpoint,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,MarkMonitor Inc.,4059
+github.com,A,85,Microsoft 365,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,true,MarkMonitor Inc.,8699
+gitlab.com,A,85,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,true,Gandi SAS,3915
+twilio.com,A,85,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.2,true,false,MarkMonitor Inc.,3557
+sendgrid.com,B,80,Google Workspace,soft_fail (~all),false,reject,true,true,TLSv1.3,false,false,MarkMonitor Inc.,3919
+postmarkapp.com,B,83,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,false,MarkMonitor Inc.,1354
+resend.com,A,90,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",1840
+intercom.com,A,85,Google Workspace,hard_fail (-all),true,quarantine,false,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",1633
+zendesk.com,A,87,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,true,MarkMonitor Inc.,2887
+freshworks.com,A,85,Google Workspace,soft_fail (~all),true,quarantine,true,false,TLSv1.3,true,true,"GoDaddy.com, LLC",2650
+pipedrive.com,A,95,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,true,"GoDaddy.com, LLC",3298
+monday.com,A,88,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,false,"GoDaddy Corporate Domains, LLC",2772
+asana.com,A,89,Google Workspace,hard_fail (-all),true,quarantine,true,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",1056
+clickup.com,A,98,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",2611
+airtable.com,B,82,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,false,MarkMonitor Inc.,1319
+miro.com,A,89,Google Workspace,soft_fail (~all),true,quarantine,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",1890
+webflow.com,B,80,Google Workspace,neutral (?all),true,reject,false,false,TLSv1.3,true,true,MarkMonitor Inc.,3430
+framer.com,A,91,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,false,"CSC Corporate Domains, Inc.",1052
+shopify.com,A,89,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,MarkMonitor Inc.,879
+klaviyo.com,A,91,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,false,"NameCheap, Inc.",5728
+mailchimp.com,A,88,Custom / Self-hosted,soft_fail (~all),true,reject,true,true,TLSv1.3,true,false,MarkMonitor Inc.,807
+segment.com,B,75,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,false,false,MarkMonitor Inc.,4148
+mixpanel.com,A,95,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,Squarespace Domains II LLC,3489
+amplitude.com,A,85,Google Workspace,hard_fail (-all),true,quarantine,true,false,TLSv1.3,true,true,MarkMonitor Inc.,3680
+posthog.com,B,81,Google Workspace,hard_fail (-all),true,quarantine,false,false,TLSv1.3,true,false,"Amazon Registrar, Inc.",942
+sentry.io,A,97,Google Workspace,hard_fail (-all),true,reject,false,true,TLSv1.3,true,true,,937
+pagerduty.com,B,84,Google Workspace,soft_fail (~all),false,reject,false,true,TLSv1.3,false,true,MarkMonitor Inc.,4678
+snyk.io,A,88,Google Workspace,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,true,,727
+okta.com,A,96,Proofpoint,hard_fail (-all),false,reject,true,true,TLSv1.3,true,false,MarkMonitor Inc.,3145
+auth0.com,A,90,Proofpoint,hard_fail (-all),true,quarantine,false,false,TLSv1.3,true,true,MarkMonitor Inc.,2838
+1password.com,A,88,Google Workspace,soft_fail (~all),true,quarantine,true,true,TLSv1.3,true,true,Tucows Domains Inc.,2799
+bitwarden.com,A,90,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"Cloudflare, Inc.",3602
+tailscale.com,A,92,Google Workspace,soft_fail (~all),true,reject,false,true,TLSv1.3,true,true,MarkMonitor Inc.,1297
+ngrok.com,A,93,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,"NameCheap, Inc.",1156
+render.com,A,95,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",3090
+railway.app,A,86,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,false,true,Namecheap Inc.,2894
+fly.io,B,77,Google Workspace,soft_fail (~all),true,quarantine,false,false,TLSv1.3,false,true,,1122
+netlify.com,A,91,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,true,false,"Name.com, Inc.",1362
+heroku.com,A,90,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,true,MarkMonitor Inc.,1540
+digitalocean.com,B,84,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,false,true,MarkMonitor Inc.,3642
+planetscale.com,B,79,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,false,true,Squarespace Domains II LLC,2692
+neon.tech,A,86,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,false,,4355
+turso.tech,B,82,Google Workspace,soft_fail (~all),true,quarantine,false,false,TLSv1.3,true,true,,1031
+upstash.com,A,85,Google Workspace,hard_fail (-all),true,quarantine,false,false,TLSv1.3,true,true,"NameCheap, Inc.",977
+algolia.com,A,90,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,OVH sas,4205
+meilisearch.com,A,90,Google Workspace,hard_fail (-all),true,reject,true,false,TLSv1.3,true,false,"Cloudflare, Inc.",3856
+pinecone.io,A,86,Google Workspace,hard_fail (-all),true,quarantine,false,true,TLSv1.3,true,false,,3125
+weaviate.io,B,81,Google Workspace,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,false,,2908
+openai.com,A,97,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,true,true,MarkMonitor Inc.,2759
+anthropic.com,A,89,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,true,MarkMonitor Inc.,3743
+cohere.com,B,80,Google Workspace,soft_fail (~all),true,quarantine,false,false,TLSv1.3,true,false,Tucows Domains Inc.,3100
+mistral.ai,A,90,Google Workspace,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,true,"Cloudflare, Inc",522
+perplexity.ai,A,90,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"GoDaddy.com, LLC",3749
+huggingface.co,C,69,Google Workspace,soft_fail (~all),true,none,false,false,TLSv1.3,true,false,,742
+replicate.com,B,81,Google Workspace,soft_fail (~all),true,quarantine,false,false,TLSv1.3,true,false,"Cloudflare, Inc.",1447
+cursor.com,B,82,Google Workspace,soft_fail (~all),true,quarantine,true,false,TLSv1.3,true,true,"NameCheap, Inc.",1400
+replit.com,A,89,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,true,Nom-iq Ltd. dba COM LAUDE,934
+retellai.com,A,94,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,"GoDaddy.com, LLC",1311
+vapi.ai,A,92,Google Workspace,soft_fail (~all),true,reject,false,true,TLSv1.3,true,true,"NameCheap, Inc.",706
+n8n.io,A,91,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,false,,3799
+make.com,A,93,Google Workspace,hard_fail (-all),true,reject,false,true,TLSv1.3,true,false,united-domains GmbH,2996
+zapier.com,A,98,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,true,true,"Name.com, Inc.",2711
+apify.com,A,99,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",1869
+firecrawl.dev,A,85,Google Workspace,soft_fail (~all),true,quarantine,false,false,TLSv1.3,true,true,Namecheap Inc.,991
+browserbase.com,B,81,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,false,"Cloudflare, Inc.",1546
+clay.com,A,90,Google Workspace,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,true,"Amazon Registrar, Inc.",1618
+apollo.io,A,90,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,false,,2761
+gong.io,B,81,Proofpoint,soft_fail (~all),true,quarantine,false,true,TLSv1.3,true,false,,3048
+outreach.io,A,94,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,,3533
+salesloft.com,A,90,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,true,"NameCheap, Inc.",2953
+loom.com,A,89,Proofpoint,hard_fail (-all),true,reject,false,false,TLSv1.3,true,false,MarkMonitor Inc.,1361
+calendly.com,B,78,Google Workspace,soft_fail (~all),true,quarantine,true,false,TLSv1.3,true,false,"GoDaddy.com, LLC",4064
+cal.com,B,81,Google Workspace,hard_fail (-all),true,quarantine,true,false,TLSv1.3,true,false,"GoDaddy.com, LLC",3955
+typeform.com,A,87,Google Workspace,hard_fail (-all),true,reject,true,true,TLSv1.3,false,false,"Amazon Registrar, Inc.",2845
+tally.so,A,94,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,,3142
+docsend.com,B,75,Proofpoint,soft_fail (~all),true,reject,false,false,TLSv1.3,false,false,MarkMonitor Inc.,3265
+docusign.com,A,88,Proofpoint,hard_fail (-all),true,reject,true,false,TLSv1.3,true,false,MarkMonitor Inc.,3152
+pandadoc.com,A,93,Google Workspace,soft_fail (~all),true,reject,true,true,TLSv1.3,true,true,"GoDaddy.com, LLC",3593
+deel.com,A,91,Google Workspace,soft_fail (~all),true,reject,false,true,TLSv1.3,true,false,"Amazon Registrar, Inc.",2652
+remote.com,A,100,Google Workspace,hard_fail (-all),true,reject,false,true,TLSv1.3,true,true,"GoDaddy.com, LLC",823
+rippling.com,B,83,Google Workspace,soft_fail (~all),true,reject,false,false,TLSv1.3,true,false,MarkMonitor Inc.,3383
+gusto.com,A,95,Google Workspace,hard_fail (-all),true,reject,true,false,TLSv1.3,true,true,"GoDaddy.com, LLC",2647
+brex.com,A,88,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",2932
+ramp.com,A,93,Google Workspace,hard_fail (-all),true,reject,true,false,TLSv1.3,true,true,"Cloudflare, Inc.",4136
+mercury.com,A,87,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,"Amazon Registrar, Inc.",3772
+wise.com,A,87,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,true,101domain GRS Limited,3717
+plaid.com,B,81,Google Workspace,soft_fail (~all),true,reject,true,false,TLSv1.3,true,false,Gandi SAS,1929
+adyen.com,A,95,Google Workspace,hard_fail (-all),true,reject,false,false,TLSv1.3,true,true,MarkMonitor Inc.,3044
